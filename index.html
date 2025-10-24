@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulados OBMEP Deluxe</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #0a0a0a;
+    color: #f0f0f0;
+  }
+  .container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+  }
+  h1 {
+    color: #FFD700;
+    text-align: center;
+    font-size: 3em;
+    margin-bottom: 10px;
+  }
+  h2 {
+    color: #1E90FF;
+    font-size: 1.8em;
+    margin-bottom: 50px;
+    text-align: center;
+  }
+  .plans {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 50px;
+  }
+  .plan {
+    background-color: #1a1a1a;
+    border: 2px solid #FFD700;
+    border-radius: 15px;
+    flex: 1 1 300px;
+    padding: 30px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .plan:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px #FFD700;
+  }
+  .plan h3 {
+    color: #FFD700;
+    margin-bottom: 15px;
+  }
+  .price {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  .benefits {
+    text-align: left;
+    margin-bottom: 25px;
+  }
+  .benefits p {
+    font-size: 1em;
+    margin: 8px 0;
+  }
+  .benefits .yes {
+    color: #00FF00;
+    font-weight: bold;
+    margin-right: 8px;
+  }
+  .benefits .no {
+    color: #FF0000;
+    font-weight: bold;
+    margin-right: 8px;
+  }
+  .cta-button {
+    background-color: #1E90FF;
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    display: inline-block;
+    transition: all 0.3s;
+    box-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700 inset;
+  }
+  .cta-button:hover {
+    background-color: #FFD700;
+    color: #000;
+    box-shadow: 0 0 20px #FFD700, 0 0 30px #FFD700 inset;
+  }
+  .testimonial {
+    background-color: #111;
+    border-left: 5px solid #FFD700;
+    padding: 20px;
+    font-style: italic;
+    margin-bottom: 40px;
+  }
+  .final-cta {
+    text-align: center;
+    font-size: 1.3em;
+    margin-bottom: 20px;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Transforme seus erros em medalhas</h1>
+    <h2>Simulados corrigidos como um avaliador da OBMEP faria</h2>
+
+    <div class="plans">
+      <!-- Plano 5 Simulados Únicos -->
+      <div class="plan">
+        <h3>5 Simulados Únicos</h3>
+        <div class="price">R$89,90</div>
+        <div class="benefits">
+          <p><span class="yes">✅</span>Correção completa com feedback detalhado</p>
+          <p><span class="yes">✅</span>Comentários de aprimoramento como avaliador OBMEP</p>
+          <p><span class="yes">✅</span>Você verá qual medalha conseguiria com cada simulado</p>
+          <p><span class="yes">✅</span>Pacote único de 5 simulados de uma vez</p>
+          <p><span class="no">❌</span>Recebimento contínuo mensal</p>
+          <p><span class="no">❌</span>Simulados extras ou bônus do plano anual</p>
+          <p><span class="no">❌</span>+1 aula particular mensalmente para tirar dúvidas e acentuar matérias com maior dificuldade</p> 
+          <p><span class="no">❌</span>slide da matéria escolhida incluindo dicas, exercícios e respostas comentadas</p>
+        </div>
+        <a class="cta-button" href="#">Quero os 5 simulados</a>
+      </div>
+
+      <!-- Plano Mensal -->
+      <div class="plan">
+        <h3>Assinatura Mensal</h3>
+        <div class="price">R$39,90/mês</div>
+        <div class="benefits">
+          <p><span class="yes">✅</span>2 simulados corrigidos por mês</p>
+          <p><span class="yes">✅</span>Feedback detalhado em cada questão</p>
+          <p><span class="yes">✅</span>Você verá qual medalha conseguiria com cada simulado</p>
+          <p><span class="yes">✅</span>Recebimento contínuo mensal</p>
+          <p><span class="no">❌</span>Pacote único de 5 simulados de uma vez</p>
+          <p><span class="no">❌</span>Simulados extras e bônus do plano anual</p>
+          <p><span class="no">❌</span>+1 aula particular mensalmente para tirar dúvidas e acentuar matérias com maior dificuldade</p> 
+          <p><span class="no">❌</span>slide da matéria escolhida incluindo dicas, exercícios e respostas comentadas</p>
+        </div>
+        <a class="cta-button" href="#">Quero treinar todo mês</a>
+      </div>
+
+      <!-- Plano Anual -->
+      <div class="plan">
+        <h3>Assinatura Anual</h3>
+        <div class="price">R$379,90/ano</div>
+        <div class="benefits">
+          <p><span class="yes">✅</span>24 simulados corrigidos ao longo do ano</p>
+          <p><span class="yes">✅</span>Feedback completo e detalhado de medalhistas</p>
+          <p><span class="yes">✅</span>Você verá qual medalha conseguiria com cada simulado</p>
+          <p><span class="yes">✅</span>Bônus exclusivo: 1 simulado extra + acesso prioritário às novas turmas</p>
+          <p><span class="yes">✅</span>Acompanhamento contínuo para evolução máxima</p>
+          <p><span class="yes">✅</span>+1 aula particular mensalmente para tirar dúvidas e acentuar matérias com maior dificuldade</p> 
+          <p><span class="yes">✅</span>slide da matéria escolhida incluindo dicas, exercícios e respostas comentadas</p>
+        </div>
+        <a class="cta-button" href="#">Quero meu plano anual</a>
+      </div>
+    </div>
+
+    <div class="testimonial">
+      “Eu achava que já estava bem preparado, até ver os comentários da correção. Cada simulado virou uma aula sobre meus próprios erros.” — <strong>Lucas M., aluno e medalhista OBMEP 2023</strong>
+    </div>
+
+    <div class="final-cta">
+      Você não precisa estudar mais — precisa estudar <strong>melhor</strong>.<br>
+      Comece agora e receba seu primeiro simulado corrigido ainda esta semana!
+    </div>
+    <div style="text-align:center;">
+      <a class="cta-button" href="#">Quero começar agora</a>
+    </div>
+  </div>
+</body>
+</html>
